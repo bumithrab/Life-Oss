@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState, type FormEvent } from 'react'
 import type { Session } from '@supabase/supabase-js'
 import { supabase, dayKey, type Habit } from './lib'
 
-const starter = ['Wake up', 'Prayer', 'Bible reading', 'Brush teeth', 'Bath', 'Get ready for college', 'Skincare', 'Eat breakfast', 'Pack lunch', 'Carry water bottle']
+const starter = ['Wake up', 'Prayer', 'Brush teeth', 'Bath', 'Get ready for college', 'Skincare', 'Eat breakfast', 'Pack lunch', 'Carry water bottle']
 const week = Array.from({ length: 7 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - 6 + i); return d })
 
 export default function Today({ session }: { session: Session }) {

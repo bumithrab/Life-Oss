@@ -82,7 +82,7 @@ export default function Today({ session }: { session: Session }) {
           </div>
         ))}
         {!loading && !shown.length && <p className="text-slate-500">{minimum ? 'Turn off minimum routine and star a few habits.' : 'Add your first habit below.'}</p>}
-        {!loading && !habits.length && <button className="link" onClick={addStarter}>Use the 10-step morning routine</button>}
+        {!loading && !habits.length && <button className="link" onClick={addStarter}>Use the 9-step morning routine</button>}
         <form onSubmit={add} className="flex gap-2 pt-2">
           <input className="input" name="title" placeholder="New habit" maxLength={80} required />
           <button className="btn">Add</button>
